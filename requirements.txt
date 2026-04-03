@@ -1,0 +1,5 @@
+akshare
+pandas
+anthropic
+python-dotenv
+streamlit
